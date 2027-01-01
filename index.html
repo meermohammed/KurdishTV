@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#10151f">
+  <title>Kurdish TV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">K</span><div><strong>کوردیش تیڤی</strong><small>KURDISH TV</small></div></div>
+      <div class="top-actions">
+        <button id="languageBtn" class="quiet" type="button">کوردی</button>
+        <button id="lowDataBtn" class="pill" type="button" aria-pressed="false">دۆخی ئینتەرنێتی لاواز: نا</button>
+      </div>
+    </header>
+    <main class="layout">
+      <section class="watch-area">
+        <div class="player-shell" id="playerShell">
+          <video id="video" controls playsinline preload="none"></video>
+          <iframe id="officialFrame" title="Official broadcaster live page" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <div class="player-overlay" id="playerOverlay">
+            <div class="overlay-symbol">▶</div>
+            <h2 id="overlayTitle">بەخێربێیت بۆ کوردیش تیڤی</h2>
+            <p id="overlayMessage">کەناڵێک هەڵبژێرە بۆ دەستپێکردنی پەخش.</p>
+            <button id="openOfficialBtn" class="primary hidden" type="button">کردنەوەی ماڵپەڕی فەرمی</button>
+          </div>
+          <div class="player-status" id="playerStatus">ئامادەیە</div>
+        </div>
+        <div class="now-playing">
+          <div><span class="eyebrow">ئێستا دەبینیت</span><h1 id="currentName">هیچ کەناڵێک هەڵنەبژێردراوە</h1></div>
+          <div class="play-actions">
+            <button id="openPageBtn" class="outline hidden" type="button">ماڵپەڕی فەرمی</button>
+            <button id="retryBtn" class="outline" type="button">دووبارە هەوڵبدەوە</button>
+          </div>
+        </div>
+        <div class="notice" id="notice">تەنها ماڵپەڕ و پەخشی فەرمی یان ڕێگەپێدراو بەکاربهێنە. هەموو ماڵپەڕەکان ڕێگە بە نیشاندانی ناوخۆیی (iframe) نادەن.</div>
+      </section>
+      <aside class="sidebar">
+        <div class="sidebar-heading"><div><span class="eyebrow">کەناڵەکان</span><h2>لیستی کەناڵ</h2></div><span class="count" id="channelCount">0</span></div>
+        <div class="channel-list" id="channelList" role="list"></div>
+        <div class="sidebar-footer">Kurdish TV <span>v1.1</span></div>
+      </aside>
+    </main>
+    <footer class="footer"><span>HTML5 • VIDAA-friendly prototype</span><span id="connectionText">چاوەڕوانی هەڵبژاردنی کەناڵ</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
